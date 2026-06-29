@@ -1,0 +1,27 @@
+# Sensitive financial statements
+*.pdf
+Ami17_april.pdf
+Huf_april17.pdf
+Trigun_april17.pdf
+Yash_april17.pdf
+
+# Master registry and output sheets
+*.xlsx
+*.xls
+Book3.xlsx
+final_portfolio_summary.xlsx
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit configuration and run state
+.streamlit/
